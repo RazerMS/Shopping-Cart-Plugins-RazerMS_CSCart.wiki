@@ -1,0 +1,35 @@
+- Download this plugin, Extract/Unzip the files. 
+
+- Upload or copy those file and folder into your CS-Cart root folder
+
+- (Skip this if your CS-Cart is not hosted in UNIX environment). 
+Please ensure the file permission is correct. It's recommended to CHMOD to 644
+
+- Go to any browser (Mozilla, Google Chrome, Internet Explorer, etc), 
+copy and paste the URL shown below into address bar on your browser. 
+(The purpose of this action is to register MOLPay Payment plugin into the database).
+    
+     `http://www.your-cscart.com/index.php?dispatch=molpay.setup`
+
+    ***Replace `www.your-cscart.com` with URL address of your shopping cart.
+
+- Login as CS-Cart Store Admin, go to `Administration` > `Payment Methods`.
+
+- Click `Add Payment` to create new payment method.
+
+- Refer to the datail below, kindly insert details into the respective fields: 
+    1. Name: MOLPay
+    2. Processor: select "MOLPay Malaysia Online Payment"
+    3. Template:(optional)
+    4. Payment Category: Internet Payments
+    5. Another fields is optional
+
+- Click on `[Configure]` tab on the right to enter your MOLPay Merchant Id & Verify key.
+
+- Fill in the details accordingly: 
+    1. Merchant ID : Your MOLPay Merchant ID 
+    2. Verify Key  : Your MOLPay Verify key. Check your merchant profile to have this key.
+
+- Click on `[Create]` button on the bottom to save all changes.
+
+- Save all the changes. You’re Done!
