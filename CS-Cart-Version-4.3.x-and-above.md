@@ -13,6 +13,22 @@ copy and paste the URL shown below into address bar on your browser.
 
     ***Replace `www.your-cscart.com` with URL address of your shopping cart.
 
+___ 
+**Attention :**
+
+Since CS-Cart Version 4.1.5 have a ``skey`` conflict with system parameter, then please add this snippet **&& empty($_REQUEST['domain']) && empty($_REQUEST['currency'])** into your cscart root folder (``app``/``controllers``/``frontend``/``init.php``)
+
+``Instruction``
+
+1. Open file ``init.php`` then find **if(!empty($_REQUEST['skey']))** on line 24.
+
+2. Paste the script after **if(!empty($_REQUEST['skey'])) {**
+
+3. Result will be like this : <br/>
+**if(!empty($_REQUEST['skey']) && empty($_REQUEST['domain']) && empty($_REQUEST['currency'])) {**
+
+___
+
 - Login as CS-Cart Store Admin, go to `Administration` > `Payment Methods`.
 
 - Click `Add Payment` to create new payment method.
