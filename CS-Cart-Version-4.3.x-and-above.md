@@ -20,7 +20,7 @@ Since CS-Cart Version 4.1.5 have a ``skey`` conflict with system parameter, then
 
 ``Instruction``
 
-1. Open file ``init.php`` then find **if(!empty($_REQUEST['skey']))** on line 24.
+1. Open file ``init.php`` then find **if(!empty($_REQUEST['skey']))** on line 26.
 
 2. Paste the script after **if(!empty($_REQUEST['skey'])) {**
 
