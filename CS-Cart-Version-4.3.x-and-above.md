@@ -22,9 +22,9 @@ Since CS-Cart Version 4.1.5 have a ``skey`` conflict with system parameter, then
 
 1. Open file ``init.php`` then find **if(!empty($_REQUEST['skey']))** on line 26.
 
-2. Paste the script after **if(!empty($_REQUEST['skey'])) {**
+2. Find this snippet code **if(!empty($_REQUEST['skey'])) {**
 
-3. Result will be like this : <br/>
+3. Replace with this code and the result will be like this : <br/>
 **if(!empty($_REQUEST['skey']) && empty($_REQUEST['domain']) && empty($_REQUEST['currency'])) {**
 
 ___
