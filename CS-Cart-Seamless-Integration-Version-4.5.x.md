@@ -52,7 +52,7 @@ ___
 
 ___
 
-- Go to MOLPay merchant portal.
+- Go to MOLPay Merchant Portal.
 
 - Click on the MERCHANT PROFILE menu. Fill in return URL and Callback URL with your shopping cart URL.
 
