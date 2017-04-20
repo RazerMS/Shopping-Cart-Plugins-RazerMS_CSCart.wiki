@@ -46,6 +46,11 @@ ___
     1. Merchant ID : Your MOLPay Merchant ID 
     2. Verify Key  : Your MOLPay Verify key. Check your merchant profile to have this key.
 
+- Fill in return URL and Callback URL with your shopping cart URL. 
+    1. Return URL : http://xxxxxxxxxxxxxx/index.php?route=payment/molpay/return_ipn
+    2. Notification URL : http://xxxxxxxxxxxxxx/index.php?route=payment/molpay/notification_ipn
+    3. Callback URL : http://xxxxxxxxxxxxxx/index.php?route=payment/molpay/callback_ipn
+
 - Click on `[Create]` button on the bottom to save all changes.
 
 - Save all the changes. You’re Done!
