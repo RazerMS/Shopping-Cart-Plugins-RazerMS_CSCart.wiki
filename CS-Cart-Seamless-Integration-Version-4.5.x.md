@@ -58,7 +58,7 @@ ___
 
 - Fill in return URL and Callback URL with your shopping cart URL. 
     1. Return URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.return
-    2. Notification URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.notify
+    2. Notification URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.notification
     3. Callback URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.callback
 
    _ *Replace xxxxxxxxxxxxxx with your shoppingcart domain_
