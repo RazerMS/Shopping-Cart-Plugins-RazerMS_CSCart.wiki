@@ -57,9 +57,9 @@ ___
 - Click on the MERCHANT PROFILE menu. Fill in return URL and Callback URL with your shopping cart URL.
 
 - Fill in return URL and Callback URL with your shopping cart URL. 
-    1. Return URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.return
-    2. Notification URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.notification
-    3. Callback URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.callback
+    1. Return URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.return&payment=molpay
+    2. Notification URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.notification&payment=molpay
+    3. Callback URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.callback&payment=molpay
 
    _ *Replace xxxxxxxxxxxxxx with your shoppingcart domain_
 
