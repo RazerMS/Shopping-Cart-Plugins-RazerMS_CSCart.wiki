@@ -54,7 +54,7 @@ ___
 
 - Go to MOLPay Merchant Portal.
 
-- Click on the MERCHANT PROFILE menu. Fill in return URL and Callback URL with your shopping cart URL.
+- Click Transaction > Transaction Settings > 3 Endpoint setting.
 
 - Fill in return URL and Callback URL with your shopping cart URL. 
     1. Return URL : http://xxxxxxxxxxxxxx/?dispatch=payment_notification.return&payment=molpay
