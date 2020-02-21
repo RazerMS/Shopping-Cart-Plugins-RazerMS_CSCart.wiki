@@ -1,4 +1,4 @@
-- Download this plugin (right-click, save as) [version 4.5.x.zip] (https://github.com/MOLPay/CSCart_Plugin/blob/master/version%204.5.x/version%204.5.x.zip), Extract/Unzip the files. 
+- Download this plugin (right-click, save as) [version 4.5.x.zip] (https://github.com/RazerMS/CSCart_Plugin/blob/master/version%204.5.x/version%204.5.x.zip), Extract/Unzip the files. 
 
 - Upload or copy those file and folder into your CS-Cart root folder
 
