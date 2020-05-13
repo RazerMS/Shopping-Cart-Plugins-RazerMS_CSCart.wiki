@@ -36,7 +36,7 @@ ___
     3. Template:(optional)
     4. Another fields is optional
 
-- Click on `[Configure]` tab on the right to enter your MOLPay Merchant Id & Verify key.
+- Click on `[Configure]` tab on the right to enter your RMS Merchant Id & Verify key.
 
 - Fill in the details accordingly: 
     1. Merchant ID : Your RMS Merchant ID 
