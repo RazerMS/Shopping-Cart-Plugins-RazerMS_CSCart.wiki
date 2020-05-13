@@ -4,7 +4,7 @@
 
 * (Skip this if your CS-Cart is not hosted in UNIX environment). Please ensure the file permission is correct. It's recommended to CHMOD to 644
 
-* Go to any browser (Mozilla, Google Chrome, Internet Explorer, etc), copy and paste the URL shown below into address bar on your browser. (The purpose of this action is to register MOLPay Payment plugin into the database).
+* Go to any browser (Mozilla, Google Chrome, Internet Explorer, etc), copy and paste the URL shown below into address bar on your browser. (The purpose of this action is to register RMS Payment plugin into the database).
 
      `http://www.your-cscart.com/index.php?dispatch=rms.setup`
 
