@@ -1,4 +1,4 @@
-* Download this plugin (right-click, save as) [version 4.11.x.zip] (https://github.com/RazerMS/CSCart_Plugin/blob/master/version 4.11.x/CSCart_version4.11.x.zip), Extract/Unzip the files.
+* Download this plugin (right-click, save as) [version 4.11.x.zip] (https://github.com/RazerMS/CSCart_Plugin/blob/master/version%204.11.x/CSCart_version4.11.x.zip), Extract/Unzip the files.
 
 * Upload or copy those file and folder into your CS-Cart root folder
 
@@ -31,17 +31,16 @@ ___
 - Click `Add Payment` to create new payment method.
 
 - Refer to the datail below, kindly insert details into the respective fields: 
-    1. Name: MOLPay
-    2. Processor: select "MOLPay Malaysia Online Payment"
+    1. Name: Razer Merchant Services
+    2. Processor: select "Razer Merchant Services Online Payment"
     3. Template:(optional)
-    4. Payment Category: Internet Payments
-    5. Another fields is optional
+    4. Another fields is optional
 
 - Click on `[Configure]` tab on the right to enter your MOLPay Merchant Id & Verify key.
 
 - Fill in the details accordingly: 
-    1. Merchant ID : Your MOLPay Merchant ID 
-    2. Verify Key  : Your MOLPay Verify key. Check your merchant profile to have this key.
+    1. Merchant ID : Your RMS Merchant ID 
+    2. Verify Key  : Your RMS Verify key. Check your merchant profile to have this key.
 
 - Click on `[Create]` button on the bottom to save all changes.
 
@@ -49,7 +48,7 @@ ___
 
 ___
 
-- Go to MOLPay Merchant Portal.
+- Go to RMS Merchant Portal.
 
 - Click Transaction > Transaction Settings > Endpoint setting.
 
